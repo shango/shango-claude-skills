@@ -1,0 +1,8 @@
+{
+  "name": "shannon-kit",
+  "version": "0.1.0",
+  "description": "prep-clear handoff skill, auto-resume hook after /clear, and a reviewer subagent.",
+  "author": {
+    "name": "Shannon"
+  }
+}
