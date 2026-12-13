@@ -6,9 +6,9 @@ Personal Claude Code plugin: skills, hooks and agents.
 
 | Piece | Path | What it does |
 | --- | --- | --- |
-| `/prep-clear` skill | `plugins/shannon-kit/skills/prep-clear/SKILL.md` | Writes and commits `docs/handoff/<feature>.md` so work can continue after `/clear` |
-| Handoff hook | `plugins/shannon-kit/hooks/hooks.json` + `scripts/load-handoff.sh` | After `/clear`, loads the newest handoff into the new session |
-| `reviewer` agent | `plugins/shannon-kit/agents/reviewer.md` | Read-only diff review: bugs, security, missing tests |
+| `/prep-clear` skill | `plugins/shango-skills/skills/prep-clear/SKILL.md` | Writes and commits `docs/handoff/<feature>.md` so work can continue after `/clear` |
+| Handoff hook | `plugins/shango-skills/hooks/hooks.json` + `scripts/load-handoff.sh` | After `/clear`, loads the newest handoff into the new session |
+| `reviewer` agent | `plugins/shango-skills/agents/reviewer.md` | Read-only diff review: bugs, security, missing tests |
 
 ## Install
 
@@ -16,7 +16,7 @@ In Claude Code:
 
 ```
 /plugin marketplace add <your-github-user>/shango-claude-skills
-/plugin install shannon-kit@shango-claude-skills
+/plugin install shango-skills@shango-claude-skills
 ```
 
 Private repo: make sure `git` can clone it (SSH key or `gh auth login`).
@@ -28,8 +28,8 @@ Private repo: make sure `git` can clone it (SSH key or `gh auth login`).
 
 ## Add a new skill
 
-1. Create `plugins/shannon-kit/skills/<name>/SKILL.md`
-2. Bump `version` in `plugins/shannon-kit/.claude-plugin/plugin.json`
+1. Create `plugins/shango-skills/skills/<name>/SKILL.md`
+2. Bump `version` in `plugins/shango-skills/.claude-plugin/plugin.json`
 3. Commit and push, then run `/plugin marketplace update shango-claude-skills` on each machine
 
 Check the structure any time with `claude plugin validate .`

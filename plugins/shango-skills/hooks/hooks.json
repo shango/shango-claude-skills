@@ -1,0 +1,16 @@
+{
+  "description": "After /clear, load the newest docs/handoff/*.md into the fresh session.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/load-handoff.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}
