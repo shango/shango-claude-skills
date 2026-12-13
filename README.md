@@ -1,4 +1,4 @@
-# shannon-claude-kit
+# shango-claude-skills
 
 Personal Claude Code plugin: skills, hooks and agents.
 
@@ -15,8 +15,8 @@ Personal Claude Code plugin: skills, hooks and agents.
 In Claude Code:
 
 ```
-/plugin marketplace add <your-github-user>/shannon-claude-kit
-/plugin install shannon-kit@shannon-claude-kit
+/plugin marketplace add <your-github-user>/shango-claude-skills
+/plugin install shannon-kit@shango-claude-skills
 ```
 
 Private repo: make sure `git` can clone it (SSH key or `gh auth login`).
@@ -30,6 +30,6 @@ Private repo: make sure `git` can clone it (SSH key or `gh auth login`).
 
 1. Create `plugins/shannon-kit/skills/<name>/SKILL.md`
 2. Bump `version` in `plugins/shannon-kit/.claude-plugin/plugin.json`
-3. Commit and push, then run `/plugin marketplace update shannon-claude-kit` on each machine
+3. Commit and push, then run `/plugin marketplace update shango-claude-skills` on each machine
 
 Check the structure any time with `claude plugin validate .`
