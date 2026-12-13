@@ -1,0 +1,16 @@
+{
+  "name": "shango-claude-skills",
+  "owner": {
+    "name": "Shannon"
+  },
+  "metadata": {
+    "description": "Shannon's personal Claude Code skills, hooks and agents."
+  },
+  "plugins": [
+    {
+      "name": "shango-skills",
+      "source": "./plugins/shango-skills",
+      "description": "prep-clear handoff skill, auto-resume hook after /clear, and a reviewer subagent."
+    }
+  ]
+}

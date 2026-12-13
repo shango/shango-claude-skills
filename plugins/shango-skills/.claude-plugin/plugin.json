@@ -1,6 +1,6 @@
 {
   "name": "shango-skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "prep-clear handoff skill, auto-resume hook after /clear, and a reviewer subagent.",
   "author": {
     "name": "Shannon"
